@@ -1,0 +1,60 @@
+
+<div id="low-stock-widget">
+    <h4>Loading...</h4>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            Q.serviceCall({
+                url: '/Services/Common/LowStockProducts/List',
+                type: 'GET',
+                onSuccess: function (response) {
+                    const container = document.getElementById('low-stock-widget');
+                    container.innerHTML = '';
+
+                    const card = document.createElement('div');
+                    card.style.border = "1px solid #ccc";
+                    card.style.borderRadius = "6px";
+                    card.style.padding = "10px";
+                    card.style.boxShadow = "0 1px 3px rgba(0,0,0,0.1)";
+
+                    const header = document.createElement('div');
+                    header.style.fontWeight = "bold";
+                    header.style.marginBottom = "10px";
+                    header.innerHTML = `⚠ Low Stock Products (${response.Count})`;
+                    card.appendChild(header);
+
+                    const table = document.createElement('table');
+                    table.style.width = "100%";
+                    table.style.borderCollapse = "collapse";
+
+                    const thead = document.createElement('thead');
+                    thead.innerHTML = `
+                        <tr>
+                            <th style="border: 1px solid #ccc; padding: 4px;">Product</th>
+                            <th style="border: 1px solid #ccc; padding: 4px;">Current Stock</th>
+                            <th style="border: 1px solid #ccc; padding: 4px;">Minimum Stock</th>
+                        </tr>
+                    `;
+                    table.appendChild(thead);
+
+                    const tbody = document.createElement('tbody');
+                    response.Products.forEach(p => {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `
+                            <td style="border: 1px solid #ccc; padding: 4px;">${p.ProductName}</td>
+                            <td style="border: 1px solid #ccc; padding: 4px;">${p.CurrentStock}</td>
+                            <td style="border: 1px solid #ccc; padding: 4px;">${p.MinimumStock}</td>
+                        `;
+                        tbody.appendChild(tr);
+                    });
+                    table.appendChild(tbody);
+
+                    card.appendChild(table);
+                    container.appendChild(card);
+                }
+            });
+        });
+    </script>
+}

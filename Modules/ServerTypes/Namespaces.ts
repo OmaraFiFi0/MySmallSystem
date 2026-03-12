@@ -1,0 +1,10 @@
+﻿export const AdministrationNS: "MySmallSystem.Administration" = "MySmallSystem.Administration";
+export const nsAdministration: "MySmallSystem.Administration." = "MySmallSystem.Administration.";
+export const CommonServicesNS: "MySmallSystem.Common.Services" = "MySmallSystem.Common.Services";
+export const nsCommonServices: "MySmallSystem.Common.Services." = "MySmallSystem.Common.Services.";
+export const InventoryNS: "MySmallSystem.Inventory" = "MySmallSystem.Inventory";
+export const nsInventory: "MySmallSystem.Inventory." = "MySmallSystem.Inventory.";
+export const MembershipNS: "MySmallSystem.Membership" = "MySmallSystem.Membership";
+export const nsMembership: "MySmallSystem.Membership." = "MySmallSystem.Membership.";
+export const ModulesInventoryStockMovementNS: "MySmallSystem.Modules.Inventory.StockMovement" = "MySmallSystem.Modules.Inventory.StockMovement";
+export const nsModulesInventoryStockMovement: "MySmallSystem.Modules.Inventory.StockMovement." = "MySmallSystem.Modules.Inventory.StockMovement.";
