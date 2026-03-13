@@ -1,10 +1,10 @@
 ﻿export const AdministrationNS: "MySmallSystem.Administration" = "MySmallSystem.Administration";
 export const nsAdministration: "MySmallSystem.Administration." = "MySmallSystem.Administration.";
-export const CommonServicesNS: "MySmallSystem.Common.Services" = "MySmallSystem.Common.Services";
-export const nsCommonServices: "MySmallSystem.Common.Services." = "MySmallSystem.Common.Services.";
-export const InventoryNS: "MySmallSystem.Inventory" = "MySmallSystem.Inventory";
-export const nsInventory: "MySmallSystem.Inventory." = "MySmallSystem.Inventory.";
 export const MembershipNS: "MySmallSystem.Membership" = "MySmallSystem.Membership";
 export const nsMembership: "MySmallSystem.Membership." = "MySmallSystem.Membership.";
-export const ModulesInventoryStockMovementNS: "MySmallSystem.Modules.Inventory.StockMovement" = "MySmallSystem.Modules.Inventory.StockMovement";
-export const nsModulesInventoryStockMovement: "MySmallSystem.Modules.Inventory.StockMovement." = "MySmallSystem.Modules.Inventory.StockMovement.";
+export const ModulesCommonAppServicesModelsNS: "MySmallSystem.Modules.Common.AppServices.Models" = "MySmallSystem.Modules.Common.AppServices.Models";
+export const nsModulesCommonAppServicesModels: "MySmallSystem.Modules.Common.AppServices.Models." = "MySmallSystem.Modules.Common.AppServices.Models.";
+export const ModulesCommonDashboardNS: "MySmallSystem.Modules.Common.Dashboard" = "MySmallSystem.Modules.Common.Dashboard";
+export const nsModulesCommonDashboard: "MySmallSystem.Modules.Common.Dashboard." = "MySmallSystem.Modules.Common.Dashboard.";
+export const StoreSystemNS: "MySmallSystem.StoreSystem" = "MySmallSystem.StoreSystem";
+export const nsStoreSystem: "MySmallSystem.StoreSystem." = "MySmallSystem.StoreSystem.";

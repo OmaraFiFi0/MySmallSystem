@@ -42,6 +42,7 @@ public partial class Startup
             options.SupportedCultures = AppServices.UserCultureProvider.SupportedCultures;
             options.RequestCultureProviders.Insert(Math.Max(options.RequestCultureProviders.Count - 1, 0),
                 new AppServices.UserCultureProvider()); // insert it before AcceptLanguage header provider
+
         });
 
         var dataProtectionKeysFolder = Configuration?["DataProtectionKeysFolder"];
@@ -87,6 +88,7 @@ public partial class Startup
             loggingBuilder.AddConsole();
             loggingBuilder.AddDebug();
         });
+
 
         services.AddSingleton<IDataMigrations, AppServices.DataMigrations>();
         services.AddSingleton<IElevationHandler, DefaultElevationHandler>();

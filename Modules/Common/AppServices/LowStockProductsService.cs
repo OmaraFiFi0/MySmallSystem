@@ -1,20 +1,19 @@
+using MySmallSystem.StoreSystem;
 using Serenity.Data;
 using Serenity.Services;
-using MySmallSystem.Inventory;
 using System.Data;
 using System.Linq;
+namespace MySmallSystem.Modules.Common.AppServices.Models;
 
-namespace MySmallSystem.Common.Services
-{
     public class LowStockProductsService : ServiceEndpoint
     {
         [HttpGet]
         public object List(IDbConnection connection)
         {
     
-            var feed = ProductRow.Fields;
+            var feed = ProductsRow.Fields;
 
-            var products = connection.List<ProductRow>()
+            var products = connection.List<ProductsRow>()
                 .Where(x => x.CurrentStock < x.MinimumStock)
                 .ToList();
             return new
@@ -29,4 +28,3 @@ namespace MySmallSystem.Common.Services
             };
         }
     }
-}

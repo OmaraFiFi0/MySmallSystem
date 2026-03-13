@@ -18,14 +18,6 @@ public static partial class Views
         public const string ValidationError = "~/Views/Errors/ValidationError.cshtml";
     }
 
-    public static partial class Inventory
-    {
-        public static partial class Category
-        {
-            public const string CategoryIndex = "~/Modules/Inventory/Category/CategoryIndex.cshtml";
-        }
-    }
-
     public static partial class Membership
     {
         public static partial class Account

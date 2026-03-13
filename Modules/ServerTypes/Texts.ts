@@ -81,21 +81,21 @@ namespace texts {
                 export const Username: string;
             }
         }
-        namespace Inventory {
-            export function asKey(): typeof Inventory;
-            export function asTry(): typeof Inventory;
-            namespace Category {
-                export function asKey(): typeof Category;
-                export function asTry(): typeof Category;
+        namespace StoreSystem {
+            export function asKey(): typeof StoreSystem;
+            export function asTry(): typeof StoreSystem;
+            namespace Categories {
+                export function asKey(): typeof Categories;
+                export function asTry(): typeof Categories;
                 export const CategoryId: string;
                 export const CategoryName: string;
                 export const EntityPlural: string;
                 export const EntitySingular: string;
                 export const IsActive: string;
             }
-            namespace Product {
-                export function asKey(): typeof Product;
-                export function asTry(): typeof Product;
+            namespace Products {
+                export function asKey(): typeof Products;
+                export function asTry(): typeof Products;
                 export const CategoryId: string;
                 export const CategoryName: string;
                 export const CurrentStock: string;
@@ -108,9 +108,9 @@ namespace texts {
                 export const ProductName: string;
                 export const UnitPrice: string;
             }
-            namespace StockMovement {
-                export function asKey(): typeof StockMovement;
-                export function asTry(): typeof StockMovement;
+            namespace StockMovements {
+                export function asKey(): typeof StockMovements;
+                export function asTry(): typeof StockMovements;
                 export const EntityPlural: string;
                 export const EntitySingular: string;
                 export const InsertUserId: string;
@@ -231,10 +231,10 @@ const Texts: typeof texts = proxyTexts({}, '', {
             UserPermission: {},
             UserRole: {}
         },
-        Inventory: {
-            Category: {},
-            Product: {},
-            StockMovement: {}
+        StoreSystem: {
+            Categories: {},
+            Products: {},
+            StockMovements: {}
         }
     },
     Forms: {
